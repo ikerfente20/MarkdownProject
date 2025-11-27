@@ -13,6 +13,7 @@ For more information, visit the [Git Documentation](https://git-scm.com/doc)
 
 ## Introduction
 (Contingut)
+nova linea
 
 ## Features
 **Important:** This project demonstrates several essential concepts of Git and Markdown.  
