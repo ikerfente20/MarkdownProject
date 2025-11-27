@@ -25,3 +25,5 @@ For more information, visit the [Git Documentation](https://git-scm.com/doc)
 
 ## License
 (Contingut)
+
+![Project Logo](images/logo.png)
