@@ -10,3 +10,18 @@ For more information, visit the [Git Documentation](https://git-scm.com/doc)
 - [Installation](#installation)
 - [Usage](#usage)
 - [License](#license)
+
+## Introduction
+(Contingut)
+
+## Features
+(Contingut)
+
+## Installation
+(Contingut)
+
+## Usage
+(Contingut)
+
+## License
+(Contingut)
