@@ -15,7 +15,15 @@ For more information, visit the [Git Documentation](https://git-scm.com/doc)
 (Contingut)
 
 ## Features
-(Contingut)
+
+Here are the main features of this project:
+
+| Feature         | Description                                      | Status       |
+|-----------------|--------------------------------------------------|--------------|
+| Markdown Support| Allows writing rich documentation using Markdown | Completed    |
+| Git Integration | Full version control workflow demonstration      | In Progress  |
+| Image Handling  | Supports adding and displaying images            | Planned      |
+
 
 ## Installation
 (Contingut)
