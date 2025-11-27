@@ -1,0 +1,81 @@
+commit 436980c45bd1fc136902f95ff761d94125a4c9c1
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:52:43 2025 +0100
+
+    Merge add-license branch into main
+
+ LICENSE.md | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 36b2910c486dd7cb5eccc9fe68d7469b708bdb85
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:48:18 2025 +0100
+
+    Enhance README with formatting
+
+ README.md | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit 1dd8e57b7f42b26303780aabe77c0d0f02f583a9
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:44:09 2025 +0100
+
+    Add feature list table to README
+
+ README.md | 10 +++++++++-
+ 1 file changed, 9 insertions(+), 1 deletion(-)
+
+commit 6de45a15a1a8e17ca76426c13122d6b1ff9b2795
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:39:41 2025 +0100
+
+    Add project logo to README
+
+ README.md       |   2 ++
+ images/logo.png | Bin 0 -> 12388 bytes
+ 2 files changed, 2 insertions(+)
+
+commit d43b28ef718f85433e84c8af6a3752a534ba9211
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:34:48 2025 +0100
+
+    Add sections to README
+
+ README.md | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+commit b2041394929fd1a8c41b7a13718a651a6656caf6
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:33:20 2025 +0100
+
+    Add hyperlinks to README
+
+ README.md | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 123e861453c0367f4fcec1c7d781447eb8e4aede
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:29:10 2025 +0100
+
+    Add README with project introduction
+
+ README.md | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit b9f4e71a719cd0fcfc9e2ab5567385dab27df50d
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:25:18 2025 +0100
+
+    Add README with project introduction
+
+ README.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit b848235891da53a902c9b7563aed1a5f4714e87f
+Author: iker <ikerfente@gmail.com>
+Date:   Thu Nov 27 19:20:26 2025 +0100
+
+     Initial commit with .gitignore
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
